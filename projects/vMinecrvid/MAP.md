@@ -36,3 +36,15 @@
 - الاستئناف في نفس جلسة Colab فقط (انقطاع الجلسة يفقد الكاش).
 - الواجهة: مسودة واحدة لكل ملف تعريف ارتباط، لا حسابات، ولا مزامنة مع GitHub.
 - ثلاث بنى تمثل القاموس: `catalog.py` و`catalog.json` و`AGENTS.md`: عدّلها معًا.
+## تحديث SAVE #7 (commit 52d2722)
+- factory/contract.py | العقد المشترك: كلمات≤6، أحجام اللقطات، Auto | catalog
+- factory/creatures.py | 25 حيوانًا و15 مخلوقًا، سلوكيات، مشي | scene.py
+- factory/appearance.py | 200 قالب مظهر (هندسة) | scene.py
+- factory/props.py | 150 عنصر عالم (15×10) | scene.py
+- factory/motions.py | 30 حركة بارامترية إضافية (الإجمالي 40) | scene.py
+- factory/physics.py / measure.py / census.py | فحص فيزياء لكل إطار، قياس الكاميرا، عدّ التنوع | check.py وrender.py
+- factory/story_tools.py | تقسيم الحوار الطويل | contract
+- factory/stories.py | القصص الطويلة العشر → examples/long-NN.json | catalog.py
+- factory/COMPAT.md / SCALE.md | التوافق والنسب
+- .github/workflows/preview.yml | معاينات CPU موسومة (espeak، ليست T4)
+- كاميرا CPU للمعاينة: `python factory/render.py --preview examples/long-01.json --out x.mp4 --height 360 --fps 12`
